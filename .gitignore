@@ -8,3 +8,8 @@ opencode.json
 .opencode/
 tmp
 .codex-cache
+# Quadropic Syntheo - directory context and settings
+.syntheo
+!,.syntheo/skills
+,.syntheo/repomap.md
+`
